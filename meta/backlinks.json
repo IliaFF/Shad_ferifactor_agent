@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "generatedAt": "2026-07-02T16:30:24.862Z",
+  "byPath": {
+    "wiki/concepts/citation-chain-fact-verification.md": {
+      "inbound": [
+        "wiki/syntheses/fact-verification-protocol.md"
+      ],
+      "outbound": []
+    },
+    "wiki/syntheses/fact-verification-protocol.md": {
+      "inbound": [],
+      "outbound": [
+        "wiki/concepts/citation-chain-fact-verification.md"
+      ]
+    }
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "version": 1,
+  "generatedAt": "2026-07-02T16:30:24.862Z",
+  "pages": [
+    {
+      "id": "concept-citation-chain-fact-verification",
+      "type": "concept",
+      "path": "wiki/concepts/citation-chain-fact-verification.md",
+      "title": "Citation-chain fact verification",
+      "aliases": [
+        "проверка фактов через цепочки цитирования",
+        "citation tracing"
+      ],
+      "summary": "Метод проверки научного утверждения путём прохода от статьи, где факт использован, к цитируемым источникам и потенциальному первоисточнику.",
+      "status": "draft",
+      "tags": [
+        "methodology",
+        "fact-verification"
+      ],
+      "updated": "2026-07-02",
+      "sourceIds": [],
+      "linksOut": [],
+      "headings": [
+        "Citation-chain fact verification",
+        "Current understanding",
+        "Key distinctions",
+        "Supporting evidence",
+        "Tensions / caveats",
+        "Open questions",
+        "Related pages"
+      ],
+      "wordCount": 261
+    },
+    {
+      "id": "synthesis-fact-verification-protocol",
+      "type": "synthesis",
+      "path": "wiki/syntheses/fact-verification-protocol.md",
+      "title": "Fact verification protocol",
+      "aliases": [
+        "протокол проверки фактов",
+        "scientific claim verification protocol"
+      ],
+      "summary": "Проектный протокол оценки научных фактов через цитирование, статусы вердиктов и требования к аудиторскому следу.",
+      "status": "draft",
+      "tags": [
+        "methodology",
+        "protocol"
+      ],
+      "updated": "2026-07-02",
+      "sourceIds": [],
+      "linksOut": [
+        "wiki/concepts/citation-chain-fact-verification.md"
+      ],
+      "headings": [
+        "Fact verification protocol",
+        "Current thesis",
+        "Why this seems true",
+        "Counterevidence / disagreement",
+        "Decision boundary",
+        "Unknowns",
+        "Related pages"
+      ],
+      "wordCount": 205
+    }
+  ]
+}

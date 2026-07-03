@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Pi/project-local runtime state
+.pi/
+
+# Obsidian local workspace noise
+.obsidian/workspace.json
+wiki/.obsidian/workspace.json
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Temporary duplicate downloads kept outside canonical sources/pdf
+/downloads/
+/s41467-018-06966-9.pdf
+
+# Rejected/wrong downloaded papers kept only for local audit
+sources/pdf/rejected/
+sources/extracted/rejected/
+
+# Logs/temp
+*.log
+*.tmp

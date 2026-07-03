@@ -1,0 +1,110 @@
+case_id: 2026-07-02-higgs-125-discovery
+claim_checked: Бозон Хиггса был обнаружен в 2012 году, его масса около 125 GeV.
+source_article:
+  title: Investigating the 95 GeV Higgs Boson Excesses within the I(1+2)HDM
+  doi: null
+  url: https://arxiv.org/abs/2502.03631
+  year: '2025'
+  pdf_path: sources/pdf/2502.03631v2.pdf
+location: Section 4 / Experimental constraints, SM-like Higgs Boson Discovery; extracted
+  lines 346-349
+verdict:
+  status: confirmed
+  confidence: high
+  summary: The claim is accurate if phrased as “about/approximately 125 GeV.” The
+    source article cites the primary 2012 ATLAS and CMS discovery papers. ATLAS reports
+    a neutral boson with measured mass 126.0 ± 0.4(stat) ± 0.4(sys) GeV and 5.9σ significance;
+    CMS reports a new boson near 125 GeV with fitted mass 125.3 ± 0.4(stat) ± 0.5(syst)
+    GeV and 5.0σ local significance.
+primary_source:
+  found: true
+  is_primary_for_claim: true
+  node_id: n1+n2
+  citation: ATLAS Collaboration (2012), DOI 10.1016/j.physletb.2012.08.020, and CMS
+    Collaboration (2012), DOI 10.1016/j.physletb.2012.08.021. These are the primary
+    experimental discovery papers for the 2012 observation of the Higgs-like boson
+    near 125 GeV.
+citation_chain:
+- node_id: n0
+  depth: 0
+  title: Investigating the 95 GeV Higgs Boson Excesses within the I(1+2)HDM
+  doi: null
+  url: https://arxiv.org/abs/2502.03631
+  pdf_path: sources/pdf/2502.03631v2.pdf
+  source_type: article
+  access_status: full_text
+  claim_quote: 'Source article has two relevant locations: Introduction: “Since the
+    discovery of a Higgs boson at the LHC in July 2012 [1,2]...”; Section 4 / Experimental
+    constraints: “the discovered SM-like Higgs boson with a mass of approximately
+    125 GeV” (this sentence cites HiggsSignals-3 [55] for the fitting code/measurements,
+    not for the original discovery).'
+  reference_used: References [1] ATLAS 2012 and [2] CMS 2012 support the July 2012
+    discovery statement in the Introduction; [55] is adjacent to the Section 4 measurement-compatibility
+    code statement and is not followed for primary discovery provenance.
+  supports_claim: unclear
+  is_primary_candidate: null
+  assessment: source article claim to verify
+- node_id: n1
+  depth: 1
+  title: Observation of a new particle in the search for the Standard Model Higgs
+    boson with the ATLAS detector at the LHC
+  doi: 10.1016/j.physletb.2012.08.020
+  url: https://doi.org/10.1016/j.physletb.2012.08.020
+  arxiv: '1207.7214'
+  pdf_path: sources/pdf/1207.7214.pdf
+  source_type: primary_experimental_article
+  access_status: full_text
+  claim_quote: 'ATLAS abstract: “Clear evidence for the production of a neutral boson
+    with a measured mass of 126.0 ± 0.4 (stat) ± 0.4 (sys) GeV is presented. This
+    observation ... has a significance of 5.9 standard deviations ... compatible with
+    the production and decay of the Standard Model Higgs boson.”'
+  reference_used: null
+  supports_claim: true
+  is_primary_candidate: true
+  assessment: Primary ATLAS 2012 discovery paper. Supports 2012 observation and mass
+    approximately 125 GeV (ATLAS measured 126.0 GeV with uncertainties).
+  graph_note: primary ATLAS; 126.0±0.6 GeV
+- node_id: n2
+  depth: 1
+  title: Observation of a new boson at a mass of 125 GeV with the CMS experiment at
+    the LHC
+  doi: 10.1016/j.physletb.2012.08.021
+  url: https://doi.org/10.1016/j.physletb.2012.08.021
+  arxiv: '1207.7235'
+  pdf_path: sources/pdf/1207.7235.pdf
+  source_type: primary_experimental_article
+  access_status: full_text
+  claim_quote: 'CMS abstract: “An excess of events is observed ... with a local significance
+    of 5.0 standard deviations, at a mass near 125 GeV, signalling the production
+    of a new particle ... a fit to these signals gives a mass of 125.3 ± 0.4 (stat.)
+    ± 0.5 (syst.) GeV.”'
+  reference_used: null
+  supports_claim: true
+  is_primary_candidate: true
+  assessment: Primary CMS 2012 discovery paper. Directly supports mass near/about
+    125 GeV and observation of a new boson.
+  graph_note: primary CMS; 125.3±0.6 GeV
+citation_edges:
+- from: n0
+  to: n1
+  relation: ref1 primary observation
+- from: n0
+  to: n2
+  relation: ref2 primary observation
+review:
+  reviewer_agent_used: true
+  reviewer_verdict: agrees
+  confidence: high
+  critical_issues: []
+  minor_issues: []
+  missed_sources_or_links: []
+  verdict_assessment: The confirmed/high-confidence verdict is valid. The source article
+    states discovery at the LHC in July 2012 with [1,2] and separately describes the
+    discovered SM-like Higgs boson with mass approximately 125 GeV. ATLAS supports
+    observation and mass 126.0 ± 0.4(stat) ± 0.4(sys) GeV; CMS supports observation
+    near 125 GeV and mass 125.3 ± 0.4(stat.) ± 0.5(syst.) GeV. The approximate wording
+    'около 125 GeV' correctly handles the values and uncertainties.
+  required_changes: []
+audit_trail:
+  checked_at: '2026-07-02T17:44:06+00:00'
+  generated_by: scripts/factverify.py render-report

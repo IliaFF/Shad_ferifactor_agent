@@ -1,0 +1,36 @@
+case_id: 2026-07-02-test-placeholder
+claim_checked: null
+source_article:
+  title: null
+  doi: null
+  url: null
+  pdf_path: sources/pdf/TBD.pdf
+  location: null
+verdict:
+  status: null
+  confidence: null
+  summary: "Тестовый кейс-заглушка: реальный факт ещё не выбран."
+primary_source:
+  found: null
+  is_primary_for_claim: null
+  citation: null
+  url_or_doi: null
+citation_chain:
+  - depth: 0
+    node_id: n0
+    source_title: "TBD source article"
+    source_type: article
+    url_or_doi: null
+    pdf_path: sources/pdf/TBD.pdf
+    access_status: waiting_for_user
+    relevant_quote: null
+    cited_next: null
+    assessment: unclear
+review:
+  reviewer_agent_used: false
+  reviewer_verdict: null
+  reviewer_notes: "Рецензия не запускалась, потому что нет реального факта."
+audit_trail:
+  checked_at: "2026-07-02T00:00:00Z"
+  tools_or_databases_used:
+    - "project scaffold only"

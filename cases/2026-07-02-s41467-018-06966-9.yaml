@@ -1,0 +1,191 @@
+case_id: 2026-07-02-s41467-018-06966-9
+created_at: '2026-07-02T17:03:14+00:00'
+updated_at: '2026-07-02T20:35:00+00:00'
+status: final
+claim: 'Проверить кристаллическую структуру ε-Fe2O3: orthorhombic family, space group
+  Pna2₁ / Pna21 (No. 33), Z=8, and structural motif with three FeO6 octahedral units
+  plus one FeO4 tetrahedral unit.'
+expected_context: Найти первоисточник для кристаллической структуры ε-Fe2O3 и проверить,
+  не искажена ли структура в статье Sans et al. 2018.
+source_article:
+  title: Stability and nature of the volume collapse of ε-Fe2O3 under extreme conditions
+  doi: 10.1038/s41467-018-06966-9
+  url: https://doi.org/10.1038/s41467-018-06966-9
+  year: '2018'
+  pdf_path: sources/pdf/2018-nature-communications-s41467-018-06966-9.pdf
+location: 'Introduction, extracted text around lines 80–105 / PDF page 2: structure
+  paragraph.'
+claim_decomposition:
+  fact_type: crystallographic / structural
+  atomic_claims:
+  - ε-Fe2O3 belongs to the orthorhombic family.
+  - Its space group is Pna21 / Pna2₁, No. 33, with Z=8.
+  - The ε-phase contains three FeO6 octahedral units and one FeO4 tetrahedral unit.
+  - Some FeO6 octahedra are strongly distorted and may be considered 5+1 coordination.
+  variables_or_entities:
+  - ε-Fe2O3
+  - space group Pna21
+  - orthorhombic crystal system
+  - FeO6 octahedra
+  - FeO4 tetrahedra
+  required_context:
+    material: epsilon iron(III) oxide / ε-Fe2O3
+    property: crystal structure at ambient/reference conditions
+citation_candidates:
+- ref_id: '22'
+  citation: Kelm, K. & Mader, W. Synthesis and structural analysis of ε-Fe2O3. Z.
+    Anorg. Allg. Chem. 631, 2383–2389 (2005). DOI 10.1002/zaac.200500283
+  why_relevant: Direct structural analysis; article text explicitly cites ref. 22
+    for distorted FeO6 coordination and nearby structural description.
+  source_type: primary_source_for_exact_crystallographic_details
+  access: 'full_text; PDF: sources/pdf/kelm2005.pdf'
+- ref_id: '25'
+  citation: Tronc, E., Chanéac, C. & Jolivet, J. P. Structural and magnetic characterization
+    of ε-Fe2O3. J. Sol. St. Chem. 139, 93–104 (1998). DOI 10.1006/jssc.1998.7817
+  why_relevant: Earlier structural and magnetic characterization; may be earliest
+    primary source for structure.
+  source_type: earliest_primary_source_found_for_structure_model
+  access: 'full_text; PDF: sources/pdf/tronc1998.pdf'
+citation_nodes:
+- node_id: n0
+  depth: 0
+  title: Stability and nature of the volume collapse of ε-Fe2O3 under extreme conditions
+  doi: 10.1038/s41467-018-06966-9
+  url: https://doi.org/10.1038/s41467-018-06966-9
+  pdf_path: sources/pdf/2018-nature-communications-s41467-018-06966-9.pdf
+  source_type: article
+  access_status: full_text
+  claim_quote: ε-Fe2O3 belongs to orthorhombic family [s.g. 33, Pna21, Z = 8] ...
+    The ε-phase contains three octahedral FeO6 units and a FeO4 tetrahedral unit ...
+    The strong distortion observed in two of the octahedral units of ε-Fe2O3 has led
+    some authors22 to consider their real coordination to be 5 + 1 instead of 6.
+  reference_used: Ref. 22 for distorted FeO6 / structural analysis; Ref. 25 is earlier
+    structural+magnetic characterization; surrounding paragraph states Pna21 without
+    explicit marker but cites structural literature nearby.
+  supports_claim: unclear
+  is_primary_candidate: null
+  assessment: source article claim to verify
+- node_id: n1
+  depth: 1
+  title: Synthesis and Structural Analysis of ϵ-Fe2O3
+  doi: 10.1002/zaac.200500283
+  url: https://doi.org/10.1002/zaac.200500283
+  pdf_path: sources/pdf/kelm2005.pdf
+  source_type: article
+  access_status: full_text
+  claim_quote: 'Kelm & Mader 2005: "Analysis of the precipitate crystals by electron
+    diffraction yields an orthorhombic crystal system and space group Pna21 ab initio";
+    "the structure type has been proposed and published in 1998 by Tronc et al.";
+    "ε-Fe2O3 ... Space Group (Nr.) Pna21 (33) ... Crystal system orthorhombic ...
+    Z 8"; "1/4 of the iron ions occupy tetrahedral sites while 3/4 occupy octahedral
+    sites"; "Layer I consists of single chains of edge-sharing FeO6 octahedrons ...
+    connected via ... FeO4 tetrahedrons"; "Layer II is built up by edge-sharing FeO6
+    octahedrons"; "Fe2-O4 of 255.7 pm ... might be interpreted as a 5+1 co-ordination."'
+  reference_used: null
+  supports_claim: true
+  is_primary_candidate: true
+  assessment: 'Definitive primary source for the exact Sans et al. crystallographic
+    statement: firm Pna21 space-group proof, Rietveld data with Z=8, atomic positions,
+    and FeO6/FeO4 coordination motif.'
+  graph_note: primary for exact Pna21/Z=8 structure
+- node_id: n2
+  depth: 1
+  title: Structural and Magnetic Characterization of ε-Fe2O3
+  doi: 10.1006/jssc.1998.7817
+  url: https://doi.org/10.1006/jssc.1998.7817
+  pdf_path: sources/pdf/tronc1998.pdf
+  source_type: article
+  access_status: full_text
+  claim_quote: 'Tronc et al. 1998 abstract: "X-ray and electron diffraction studies
+    established that ε-Fe2O3 is orthorhombic (a = 509.5 pm, b = 878.9 pm, c = 943.7
+    pm, Pna21)"; discussion: "The structure of ε-Fe2O3 determined herein is similar
+    to that of GaFeO3"; "oxygen sandwiches containing six-coordinated iron alternate
+    with sandwiches containing six- and four-coordinated iron"; Mössbauer section:
+    "three octahedral sites and one tetrahedral site" and octahedral:tetrahedral spectral
+    area ratio "3:1".'
+  reference_used: null
+  supports_claim: true
+  is_primary_candidate: true
+  assessment: Earliest primary source found for the ε-Fe2O3 structure model/orthorhombic
+    Pna21 assignment. Kelm & Mader 2005 explicitly says Tronc et al. 1998 proposed
+    the structure type, while Kelm supplies later firm space-group analysis and refined
+    crystallographic details.
+  graph_note: earliest structural model found
+citation_edges:
+- from: n0
+  to: n1
+  relation: ref22 exact structural details
+- from: n0
+  to: n2
+  relation: ref25 earlier ε-phase characterization
+- from: n1
+  to: n2
+  relation: cites prior structure model
+mcp_context:
+  recommended_tools:
+  - papersflow_verify_citation
+  - papersflow_get_citation_graph
+  - papersflow_expand_citation_graph
+  - paper_search_scihub_get_crossref_paper_by_doi
+  - paper_search_scihub_download_with_fallback
+  - wiley_scholar_gateway_semanticSearch
+  notes:
+  - 'paper_search_scihub_get_crossref_paper_by_doi resolved DOI metadata: Nature Communications
+    2018, DOI 10.1038/s41467-018-06966-9, PDF URL https://www.nature.com/articles/s41467-018-06966-9.pdf.'
+  - papersflow_get_citation_graph returned seed W2898336976 with 5 outgoing reference
+    candidates and 5 incoming citation candidates; currently stored two placeholder
+    graph nodes pending title/DOI resolution.
+  - wiley_scholar_gateway_semanticSearch for epsilon Fe2O3 volume collapse near 27
+    GPa returned related high-pressure oxide literature, useful as background but
+    not direct citation-chain evidence.
+  - papersflow_verify_citation resolved Kelm & Mader 2005 DOI 10.1002/zaac.200500283.
+  - paper_search_scihub_search_crossref returned CrossRef abstract for Kelm & Mader
+    2005 with direct support for orthorhombic Pna21 and structural motif.
+  - papersflow_verify_citation resolved Tronc, Chanéac & Jolivet 1998 DOI 10.1006/jssc.1998.7817.
+  - Attempted paper_search_scihub_download_with_fallback for Kelm & Mader; first result
+    was an incorrect 2026 ACS Omega paper and was moved to sources/pdf/rejected/.
+  - Reviewer required downgrade from confirmed to ambiguous because available Kelm
+    evidence is metadata_abstract only and Tronc 1998 remains unresolved.
+  - Attempted OA fallback for Tronc 1998; MCP returned incorrect EuropePMC/ACS Omega
+    PDF again, moved to sources/pdf/rejected/not-tronc-europepmc_PMID_41626496.pdf.
+  - User provided kelm2005.pdf and tronc1998.pdf; both extracted successfully with
+    no OCR needed.
+  - 'Full text resolved reviewer blockers: Kelm verifies Pna21(33), orthorhombic,
+    Z=8, Rietveld data, FeO6/FeO4 motif; Tronc verifies earlier orthorhombic Pna21
+    model and three octahedral + one tetrahedral sites.'
+verdict:
+  status: confirmed
+  confidence: high
+  summary: The crystal-structure claim in Sans et al. 2018 is accurate. Full-text
+    checking confirms ε-Fe2O3 is orthorhombic with space group Pna21/Pna2₁ (No. 33),
+    Z=8, and the expected Fe coordination motif. The earliest primary source found
+    for the structure model is Tronc, Chanéac & Jolivet 1998; the definitive primary
+    source for the exact Pna21/Z=8/refined structure details used by Sans et al. is
+    Kelm & Mader 2005.
+primary_source:
+  found: true
+  is_primary_for_claim: true
+  node_id: n2+n1
+  citation: 'Earliest structure model found: Tronc, E., Chanéac, C., & Jolivet, J.
+    P. (1998). Structural and Magnetic Characterization of ε-Fe2O3. Journal of Solid
+    State Chemistry, 139(1), 93–104. DOI: 10.1006/jssc.1998.7817. Definitive exact
+    crystallographic details: Kelm, K., & Mader, W. (2005). Synthesis and Structural
+    Analysis of ϵ-Fe2O3. Zeitschrift für Anorganische und Allgemeine Chemie, 631(12),
+    2383–2389. DOI: 10.1002/zaac.200500283.'
+review:
+  reviewer_agent_used: true
+  reviewer_verdict: agrees
+  confidence: high
+  critical_issues: []
+  minor_issues: []
+  missed_sources_or_links: []
+  verdict_assessment: The confirmed verdict is valid. Full-text Kelm 2005 verifies
+    orthorhombic Pna21 No.33, Z=8, and FeO6/FeO4 coordination motif; Tronc 1998 is
+    an earlier primary source for the orthorhombic Pna21/Z=8 structure model and three-octahedral/one-tetrahedral
+    site assignment.
+  required_changes: []
+remaining_uncertainty:
+- 'No unresolved blocker for the checked claim. Historical note: older pre-1998 works
+  reported/synthesized ε-Fe2O3, but the earliest primary source found for the structure
+  model checked here is Tronc et al. 1998; Kelm & Mader 2005 provides the definitive
+  refined crystallographic details used to validate Sans et al. 2018.'

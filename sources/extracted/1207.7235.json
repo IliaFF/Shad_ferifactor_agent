@@ -1,0 +1,10 @@
+{
+  "pdf": "sources/pdf/1207.7235.pdf",
+  "pages": 42,
+  "total_chars": 105033,
+  "empty_pages": [
+    2
+  ],
+  "needs_ocr": false,
+  "extracted_path": "sources/extracted/1207.7235.md"
+}

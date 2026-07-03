@@ -1,0 +1,158 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1200" viewBox="0 0 1800 1200">
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M2,2 L10,6 L2,10 Z" fill="#334155"/>
+    </marker>
+    <style>
+      .bg { fill: #f8fafc; }
+      .title { font: 700 44px Arial, sans-serif; fill: #0f172a; }
+      .subtitle { font: 400 22px Arial, sans-serif; fill: #475569; }
+      .box { rx: 22; stroke-width: 3; }
+      .box-title { font: 700 24px Arial, sans-serif; fill: #0f172a; }
+      .box-text { font: 400 18px Arial, sans-serif; fill: #1e293b; }
+      .small { font: 400 16px Arial, sans-serif; fill: #334155; }
+      .arrow { stroke: #334155; stroke-width: 3; fill: none; marker-end: url(#arrow); }
+      .label { font: 700 16px Arial, sans-serif; fill: #334155; }
+      .note { font: 400 18px Arial, sans-serif; fill: #0f172a; }
+      .legend-title { font: 700 22px Arial, sans-serif; fill: #0f172a; }
+    </style>
+  </defs>
+
+  <rect width="1800" height="1200" class="bg"/>
+
+  <text x="70" y="70" class="title">Архитектура SHAD Fact Verification</text>
+  <text x="70" y="108" class="subtitle">Что происходит, когда пользователь даёт научный факт и PDF статьи</text>
+
+  <!-- User -->
+  <rect x="70" y="170" width="260" height="155" class="box" fill="#dbeafe" stroke="#2563eb"/>
+  <text x="100" y="210" class="box-title">1. Пользователь</text>
+  <text x="100" y="245" class="box-text">Даёт:</text>
+  <text x="100" y="275" class="box-text">• факт / утверждение</text>
+  <text x="100" y="305" class="box-text">• PDF статьи</text>
+
+  <!-- Intake -->
+  <rect x="430" y="160" width="330" height="175" class="box" fill="#e0f2fe" stroke="#0284c7"/>
+  <text x="460" y="200" class="box-title">2. pi/chat intake</text>
+  <text x="460" y="235" class="box-text">Я принимаю ввод в чате</text>
+  <text x="460" y="265" class="box-text">и создаю рабочий кейс.</text>
+  <text x="460" y="300" class="small">Команда: factverify.py init-case</text>
+
+  <!-- Case -->
+  <rect x="860" y="135" width="360" height="220" class="box" fill="#dcfce7" stroke="#16a34a"/>
+  <text x="890" y="175" class="box-title">3. Case workspace</text>
+  <text x="890" y="210" class="box-text">Главная карточка проверки.</text>
+  <text x="890" y="245" class="box-text">Там лежит состояние:</text>
+  <text x="890" y="275" class="box-text">• claim</text>
+  <text x="890" y="305" class="box-text">• источники</text>
+  <text x="890" y="335" class="box-text">• verdict</text>
+  <text x="890" y="365" class="small">cases/*.yaml + cases/*.md</text>
+
+  <!-- PDF -->
+  <rect x="1300" y="135" width="390" height="220" class="box" fill="#fef3c7" stroke="#d97706"/>
+  <text x="1330" y="175" class="box-title">4. Локальные PDF</text>
+  <text x="1330" y="210" class="box-text">Все статьи хранятся внутри</text>
+  <text x="1330" y="240" class="box-text">проекта, чтобы проверку</text>
+  <text x="1330" y="270" class="box-text">можно было повторить.</text>
+  <text x="1330" y="315" class="small">sources/pdf/*.pdf</text>
+  <text x="1330" y="345" class="small">sources/extracted/*.md</text>
+
+  <!-- Executor -->
+  <rect x="430" y="470" width="390" height="255" class="box" fill="#ede9fe" stroke="#7c3aed"/>
+  <text x="460" y="510" class="box-title">5. Executor agent</text>
+  <text x="460" y="545" class="box-text">Основной агент проверки.</text>
+  <text x="460" y="580" class="box-text">Он ищет точную цитату,</text>
+  <text x="460" y="610" class="box-text">ссылку рядом с фактом,</text>
+  <text x="460" y="640" class="box-text">читает первоисточники</text>
+  <text x="460" y="670" class="box-text">и строит цепочку.</text>
+  <text x="460" y="705" class="small">Вывод: preliminary verdict</text>
+
+  <!-- MCP -->
+  <rect x="920" y="465" width="380" height="265" class="box" fill="#fae8ff" stroke="#c026d3"/>
+  <text x="950" y="505" class="box-title">6. MCP research tools</text>
+  <text x="950" y="540" class="box-text">Инструменты поиска статей:</text>
+  <text x="950" y="575" class="box-text">• PapersFlow</text>
+  <text x="950" y="605" class="box-text">• paper-search-scihub</text>
+  <text x="950" y="635" class="box-text">• Wiley Scholar Gateway</text>
+  <text x="950" y="680" class="small">Они помогают найти DOI, PDF,</text>
+  <text x="950" y="705" class="small">citation graph и metadata.</text>
+
+  <!-- Verdict -->
+  <rect x="1380" y="465" width="310" height="265" class="box" fill="#fee2e2" stroke="#dc2626"/>
+  <text x="1410" y="505" class="box-title">7. Verdict engine</text>
+  <text x="1410" y="540" class="box-text">Итоговый статус:</text>
+  <text x="1410" y="575" class="box-text">• confirmed</text>
+  <text x="1410" y="605" class="box-text">• distorted</text>
+  <text x="1410" y="635" class="box-text">• unsupported</text>
+  <text x="1410" y="665" class="box-text">• citation_dead_end</text>
+  <text x="1410" y="695" class="box-text">• ambiguous</text>
+
+  <!-- Reviewer -->
+  <rect x="430" y="850" width="390" height="220" class="box" fill="#fce7f3" stroke="#db2777"/>
+  <text x="460" y="890" class="box-title">8. Reviewer agent</text>
+  <text x="460" y="925" class="box-text">Второй агент проверяет:</text>
+  <text x="460" y="960" class="box-text">• не пропущены ли ссылки</text>
+  <text x="460" y="990" class="box-text">• верны ли цитаты</text>
+  <text x="460" y="1020" class="box-text">• корректен ли verdict</text>
+  <text x="460" y="1050" class="small">Успех: reviewer_verdict = agrees</text>
+
+  <!-- Outputs -->
+  <rect x="940" y="850" width="360" height="220" class="box" fill="#ccfbf1" stroke="#0f766e"/>
+  <text x="970" y="890" class="box-title">9. Outputs</text>
+  <text x="970" y="925" class="box-text">Финальные артефакты:</text>
+  <text x="970" y="960" class="box-text">• Markdown-отчёт</text>
+  <text x="970" y="990" class="box-text">• YAML-результат</text>
+  <text x="970" y="1020" class="box-text">• Mermaid-граф</text>
+  <text x="970" y="1055" class="small">outputs/*-report.md</text>
+
+  <!-- Wiki -->
+  <rect x="1380" y="850" width="310" height="220" class="box" fill="#e2e8f0" stroke="#475569"/>
+  <text x="1410" y="890" class="box-title">10. Wiki memory</text>
+  <text x="1410" y="925" class="box-text">Долговременная память</text>
+  <text x="1410" y="955" class="box-text">проекта:</text>
+  <text x="1410" y="990" class="box-text">• источники</text>
+  <text x="1410" y="1020" class="box-text">• анализы</text>
+  <text x="1410" y="1050" class="box-text">• история решений</text>
+
+  <!-- Arrows -->
+  <path d="M330 247 L430 247" class="arrow"/>
+  <text x="350" y="230" class="label">ввод</text>
+
+  <path d="M760 247 L860 247" class="arrow"/>
+  <text x="785" y="230" class="label">создать кейс</text>
+
+  <path d="M1220 247 L1300 247" class="arrow"/>
+  <text x="1235" y="230" class="label">PDF</text>
+
+  <path d="M1040 355 L705 470" class="arrow"/>
+  <text x="760" y="410" class="label">состояние кейса</text>
+
+  <path d="M1495 355 L820 530" class="arrow"/>
+  <text x="1100" y="430" class="label">извлечённый текст</text>
+
+  <path d="M820 595 L920 595" class="arrow"/>
+  <text x="840" y="575" class="label">поиск источников</text>
+
+  <path d="M1300 595 L1380 595" class="arrow"/>
+  <text x="1310" y="575" class="label">evidence</text>
+
+  <path d="M625 725 L625 850" class="arrow"/>
+  <text x="645" y="790" class="label">черновик</text>
+
+  <path d="M820 960 L940 960" class="arrow"/>
+  <text x="845" y="940" class="label">после review</text>
+
+  <path d="M1300 960 L1380 960" class="arrow"/>
+  <text x="1315" y="940" class="label">сохранить</text>
+
+  <path d="M1535 730 L1535 850" class="arrow"/>
+  <text x="1550" y="790" class="label">финальный статус</text>
+
+  <!-- Legend -->
+  <rect x="70" y="850" width="280" height="220" class="box" fill="#ffffff" stroke="#94a3b8"/>
+  <text x="100" y="890" class="legend-title">Главная идея</text>
+  <text x="100" y="930" class="note">Мы не просто отвечаем.</text>
+  <text x="100" y="960" class="note">Мы строим проверяемую</text>
+  <text x="100" y="990" class="note">цепочку доказательств:</text>
+  <text x="100" y="1030" class="note">факт → ссылка → источник</text>
+  <text x="100" y="1060" class="note">→ первоисточник → verdict</text>
+</svg>
